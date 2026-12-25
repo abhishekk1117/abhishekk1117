@@ -20,7 +20,7 @@
 
 I'm **Nenavath Abhishek Naik**, a Computer Science undergraduate (**B.Sc. CS @ BITS Pilani & NIAT**) focused on **systems engineering, developer tooling, and open-source software**. I enjoy diving into unfamiliar codebases, pinning down subtle edge-case bugs, and shipping clean, well-tested pull requests across **Python, C/C++, and JavaScript/TypeScript**.
 
-- **Currently contributing to:** `accordproject/concerto`, `sugarlabs/musicblocks-v4`, `eclipse-sumo/sumo`, `ManimCommunity/manim`, `beeware/briefcase`, `pytest-dev/pytest`, and `openwisp/netjsonconfig`
+- **Currently contributing to:** `accordproject/concerto`, `json-schema-org/JSON-Schema-Test-Suite`, `eclipse-sumo/sumo`, `ManimCommunity/manim`, `beeware/briefcase`, `pytest-dev/pytest`, and `openwisp/netjsonconfig`
 - **Core interests:** Compilers & schemas, test frameworks, simulation/robotics tooling, networking, and full-stack TypeScript
 - **Reach me:** [nenavathabhishekn@gmail.com](mailto:nenavathabhishekn@gmail.com)
 
@@ -37,7 +37,7 @@ I'm **Nenavath Abhishek Naik**, a Computer Science undergraduate (**B.Sc. CS @ B
 | **`pytest-dev/pytest`** | [`#15725`](https://github.com/pytest-dev/pytest/pull/15725) | Test collection for `typing.Protocol` subclasses | ![Open](https://img.shields.io/badge/open-1-238636?style=flat-square) |
 | **`openwisp/netjsonconfig`** | [`#450`](https://github.com/openwisp/netjsonconfig/pull/450) | Text variables in IP address mask schema field | ![Open](https://img.shields.io/badge/open-1-238636?style=flat-square) |
 | **`JdeRobot/PerceptionMetrics`** | [`#732`](https://github.com/JdeRobot/PerceptionMetrics/pull/732) · [`#733`](https://github.com/JdeRobot/PerceptionMetrics/pull/733) | YOLO/COCO label counting & absolute path handling | ![Open](https://img.shields.io/badge/open-2-238636?style=flat-square) |
-| **`sugarlabs/musicblocks-v4`** | *Upcoming* | TypeScript / Masonry / Runtime contributions | ![In Progress](https://img.shields.io/badge/status-active-0A66C2?style=flat-square) |
+| **`json-schema-org/JSON-Schema-Test-Suite`** | [`#1376`](https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1376) · [`#1377`](https://github.com/json-schema-org/JSON-Schema-Test-Suite/pull/1377) | RFC 3986 `uri-reference` query/fragment tests, `.gitignore` | ![Open](https://img.shields.io/badge/open-2-238636?style=flat-square) |
 
 ---
 
